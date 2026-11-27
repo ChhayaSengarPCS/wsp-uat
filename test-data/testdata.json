@@ -1,0 +1,411 @@
+{
+  "organization": {
+    "name": "uat"
+  },
+  "validUser": {
+    "username": "chhayauattest@pcs.in",
+    "password": "Abc@1234",
+    "user": "chhaya",
+    "usernamewithemail": "chhaya (chhayauattest@pcs.in)",
+    "emailCC": "chhayauattest@pcs.in;"
+  },
+ 
+ 
+  "reservationSettings": {
+    "reservedStatus": "Checked Out",
+    "excludeAssetConditions": [
+      "Non-functional",
+      "Damaged but Functional"
+    ],
+    "excludeEquipmentStatus": [
+      "Checked Out for Maintenance"
+    ],
+    "excludeEquipmentStatusUpdate": [
+      "Checked Out for Maintenance",
+      "Checked Out"
+    ],
+    "excludeEquipmentType": [
+      "Consumables"
+    ],
+    "showBillingForConsumables": true,
+    "billingData": {
+      "location": [
+        "Prince George (3456 Opie Crescent)"
+      ],
+      "numberOfDays": "0",
+      "billingEmails": [
+        "Faisal Hasan (faisal.hasan@assetinfinity.com)"
+      ],
+      "billingERPMailLocation": [
+        "Gabba"
+      ],
+      "billingERPMailLocationSecond": [
+        "Adelaide (83 Pirie Street)"
+      ],
+      "ticketlocation": [
+        "Canada1",
+        "British Columbia",
+        "Prince George (3456 Opie Crescent)"
+      ]
+    }
+  },
+
+  "requisition": {
+    "nlrListDropdown": "All Regional NLRs",
+    "nlr": "NLR-AU-L-test",
+    "location": [
+      "Prince George (3456 Opie Crescent)"
+    ],
+    "equipmentType": [
+      "Automation_Chhaya"
+    ],
+    "newrequest": {
+      "requiredDateOffset": 0,
+      "requiredUntilOffset": 1,
+      "equipmentType": "Automation_Chhaya",
+      "quantity": "1",
+      "task": "test (0001)"
+    },
+    "modalwindow": {
+      "project": "31032601"
+    }
+  },
+ 
+  "requisitionWithoutAutoFulfillment": {
+    "location": [
+      "Prince George (3456 Opie Crescent)"
+    ],
+    "equipmentType": [
+      "Automation_Chhaya"
+    ],
+    "nlrListDropdown": "All Regional NLRs",
+    "nlr": "NLR-AU-L-test",
+    "reqlocation": "Automation location test",
+    "reqequipmentType": "Automation_Chhaya",
+    "newrequest": {
+      "requiredDateOffset": 0,
+      "requiredUntilOffset": 1,
+      "equipmentType": "Automation_Chhaya",
+      "quantity": "2000",
+      "task": "test (0001)"
+    },
+    "modalwindow": {
+      "project": "31032601"
+    }
+  },
+
+  "equipment": {
+    "equipmentType": "Consumables > Cold Weather Gloves",
+    "location": "_Testing Region > assetlocation231",
+    "cuurentLocation": "Automation_location_Chhaya",
+    "homeLocation": "Automation_location_Chhaya",
+    "status": "Available/Checked In",
+    "revenueGroup": "1",
+    "equipmentTypeForCheckout": "Automation_Chhaya",
+    "notChargeable": "Not Chargeable",
+    "partiallyChargeable": "Partially Chargeable",
+    "fullyChargeable": "Fully Chargeable",
+    "NLRListScope": "All Regional NLRs",
+    "NLR": "NLR-AU-L-Chhaya",
+    "lostFindNLR": "NLR 333",
+    "ticketLocation": "Automation location test",
+    "ticketNlR": "NLR-AU-L-test"
+  },
+ 
+  "billing": {
+    "location": [
+      "Prince George (3456 Opie Crescent)"
+    ],
+    "equipmentType": [
+      "Bulldozer"
+    ],
+
+     "bookingequipmentType":[
+      "Automation_Chhaya"
+     ],
+    "newrequest": {
+      "requiredDateOffset": 0,
+      "requiredUntilOffset": 7,
+      "equipmentType": "Automation_Chhaya",
+      "quantity": "2",
+      "task": "test (0001)"
+    },
+    "modalwindow": {
+      "project": "31032601"
+    }
+  },
+  
+  "booking": {
+    "equipmentCurrentLocation": "Automation_location_Chhaya",
+    "equipmentHomeLocation": "Automation_location_Chhaya",
+    "addequipmentType": "Automation_Category",
+    "location": [
+      "Automation_location_Chhaya"
+    ],
+    "equipmentType": [
+      "Automation_Category"
+    ],
+     "bookingEquipmentType":[
+      "Automation_Chhaya"
+     ],
+    "modalwindow": {
+      "project": "31032601",
+      "task": "test (0001)"
+    },
+    "multipleEquipmentType": [
+      "ACATE1785324855263",
+      "ACATE1785389321379",
+      "ACATE1785844759816",
+      "ACATE1785847095364",
+      "ACATE1785847847978",
+      "ACATE1785906515972",
+      "ACATE1786088067104",
+      "ACATE1786088662006",
+      "ACATE1786093464982",
+      "ACATE1786447804839",
+      "ACATE1786947347620",
+      "ACATE1786951886524"
+    ]
+  },
+  "updateprojectbillingreport": {
+    "secondprojectnameSearch": "Project Faisal",
+    "secondprojectname": "Project Faisal (PF-001)",
+    "secondtask": "Geotechnical Investigation - Hydrovac"
+  },
+  "indirectBilling": {
+    "firstprojectnamesearch": "GLDIRPROJ01",
+    "firstprojectname": "Global Test Direct Project 1 (GLDIRPROJ01)",
+    "firsttask": "Task 101 for GLDIRPROJ01"
+  },
+  "purchaseOrder": {
+    "vendor": "Vendor-test-t01",
+    "requestNumber": "",
+    "poCreatedBy": "ChhayaSengar",
+    "purchaseOrderNumber": "PO4202622",
+    "purchaseOrderDate": "11/05/2026",
+    "paymentTerms": "NA",
+    "poCreatedDate": "10/05/2026 01:28 pm",
+    "deliveryDate": "20/06/2026",
+    "poStatus": "Pending",
+    "deliveryLocation": "Canada > British Columbia > Prince George (3456 Opie Crescent)",
+    "lineItemType": "Asset",
+    "assetItemName": "ast6",
+    "quantity": 1,
+    "unit": null,
+    "poModified": null,
+    "poDiscount": 0,
+    "description": "desc-at01",
+    "rate": 800.00,
+    "amount": 800.00,
+    "discount": 0.00,
+    "tax": 0.00,
+    "taxAmount": 0.00,
+    "total": 800.00,
+    "receivable": "Yes",
+    "vendorQuotation": null,
+    "movable": "No",
+    "applicable": "Yes",
+    "additionalEmailRecipients": null,
+    "uploadPDF": null,
+    "termsConditions": "Yes",
+    "sendEmailToVendor": "No",
+    "bulkUploadPOLineItems": "No",
+    "saveAsDraft": "No",
+    "poDataForBulkUpload": "No",
+    "pendingApproval": "ChhayaSengar",
+    "status": "Mark As Sent( Pending )",
+    "poValue": null
+  },
+  "lostFoundAsset": {
+    "assetId": 26,
+    "assetName": "TestEquipmentAuto-update",
+    "remarks": "AutoTest-1",
+    "assetStatusMissing": "Missing",
+    "assetStatusFound": "Found",
+    "assetStatusDiscarded": "Discarded",
+    "lostFoundGridAdditionalCC": "abbie.lees@test.com",
+    "additionalCC": [
+      "abbie.lees@test.com"
+    ]
+  },
+  "email": {
+    "lostEmailSubject": "Equipment has been reported Missing",
+    "lostEmailTo": "faisal.hasan@assetinfinity.com",
+    "lostEmailCC": "abbie.lees@test.com;faisal.hasan@assetinfinity.com;",
+    "foundEmailSubject": "Equipment has been reported Found",
+    "foundEmailTo": "faisal.hasan@assetinfinity.com",
+    "foundEmailCC": "chhayauattest@pcs.in;",
+    "discardAssetEmailSubject": "Equipment Discarded"
+  },
+  "reservationSettingsCase": {
+    "reservedStatus": "AutoStatus-t01",
+    "excludeAssetConditions": [
+      "AutoCondition-t01"
+    ],
+    "excludeEquipmentStatus": [
+      "AutoStatus-t01"
+    ],
+    "excludeEquipmentStatusUpdate": [],
+    "excludeEquipmentType": [
+      "AutoCategory-t01"
+    ],
+    "equipmentType": "AutoCategory-t01",
+    "location": "_Testing Region > assetlocation231",
+    "homeLocation": "Automation_location_Chhaya",
+    "status": "AutoStatus-t01",
+    "revenueGroup": "1",
+    "notChargeable": "No",
+    "currentLocation": "Canada1 > British Columbia > Prince George (3456 Opie Crescent)",
+    "bookingLocation": [
+      "Automation_location_Chhaya"
+    ],
+    "bookingEquipmentType": [
+      "AutoCategory-t01"
+    ]
+  },
+  "assetdisplayinbooking": {
+    "equipmentCurrentLocation": "Automation_Category",
+    "equipmentHomeLocation": "Automation_Category",
+    "addequipmentType": "Automation_Category",
+    "nlrListDropdown": "All Regional NLRs",
+    "nlrAssetDisplayCase": "NLR-AU-L-Category",
+    "location": [
+      "Automation_Category"
+    ],
+    "equipmentType": [
+      "Automation_Category"
+    ]
+  },
+  "disacrdAsset": {
+    "assetWiseRemark": "AutoTest",
+    "remarks": "Final Remark",
+    "status": "Damage/Write Off"
+  },
+  "manageUser": {
+    "reportingManager": "Aasman, Alex",
+    "viewReportingManager": "Aasman, Alex (Alex.Aasman@test.com)",
+    "updateReportingManager": "Aasman, Alex (Alex.Aasman@test.com)",
+    "role": "Owner",
+    "defaultLocation": "Automation_location_Chhaya",
+    "costCentre": "CA040075-E&I-INFRA-Ontario-INF-LD&ME-LD&ME ON-ON",
+    "language": "English",
+    "defualtScreen": "Add Asset",
+    "addLocation": "Automation_location_Chhaya",
+    "timeZone": "(UTC +05:30) India Standard Time",
+    "currency": "ALL",
+    "gridLocation": "Automation_location_Chhaya, Automation location test",
+    "updateLocation": "Automation location test",
+    "defaultView": "Default View",
+    "resetPasswordEmailSubject": "Reset Password-Asset Infinity"
+  },
+  "location": {
+    "primaryLocationhead": "Aasman, Alex",
+    "country": "India",
+    "region": "Asia",
+    "subRegion": "Uttar Pradesh",
+    "city": "Noida",
+    "postCode": "201309",
+    "alternateLocationHead": "Adom, Denise",
+    "costCenter": "1",
+    "users": "Aasman, Alex",
+    "locationName": "testlocation",
+    "language": "Arabic",
+    "geoLocationRange": "0",
+    "customView": "Default View",
+    "updatePrimaryLocationhead": "Aasman, Alex(Alex.Aasman@test.com)",
+    "updateAlternateLocationHead": "Adom, Denise",
+    "updateUsers": "Aasman, Alex(Alex.Aasman@test.com)"
+  },
+  "equipmentType": {
+    "categoryName": "categoryName",
+    "categoryCode": "categoryCode",
+    "parentCategory": "Parent Category",
+    "categoryNameforLanguage": "Category Name -Arabic",
+    "language": "Arabic",
+    "endOfLife": "2",
+    "endOfLifeType": "Day(s)",
+    "depreciationPercent": "10",
+    "scrapValue": "100",
+    "scrapValueType": "Percentage(%)",
+    "cascadeToggle": "Yes",
+    "inventoryToggle": "Yes",
+    "linkedAssetToggle": "Yes",
+    "createdBy": "chhaya",
+    "viewEndOfLife": "2 - Day(s)",
+    "viewDepreciationPercent": "10",
+    "viewScrapValueType": "100 - Percentage(%)"
+  },
+  "categoryWiseRecurringTicket": {
+    "issueType": "Ticket Type Automation",
+    "equipmentType": "ACATE1792662812478",
+    "equipmentLocation": "ALT1792662812475",
+    "ticketGroup": "automation group",
+    "assignedTo": "Aasman, Alex (Alex.Aasman@test.com)",
+    "priority": "Medium1",
+    "serverity": "High",
+    "occurs": "Weekly",
+    "ticketScheduleBased": "Created Date",
+    "ticketBeforeDropdown": "On Completion of Ticket",
+    "createNextTicketOn": "As per Completion date",
+    "startAfterDays": "0",
+    "activityDurationDays": "1",
+    "defaultView": "Default View",
+    "manageTicketStatus": "Open",
+    "occursOneTime": "One Time",
+    "equipmentTypeOneTime": "ALT17923972517874",
+    "equipmentLocationOneTime": "ALT17923972517874",
+    "CreateNextTicketOnCompletion": "Completion Date",
+    "NLRListScope": "All Regional NLRs",
+    "NLR": "ALT-test-11"
+  },
+  "recurringTicket": {
+    "ticketType": "Ticket Type Automation",
+    "equipmentType": "Automation_Chhaya",
+    "equipmentLocation": "Automation_location_Chhaya",
+    "ticketGroup": "automation group",
+    "assignedTo": "Aasman, Alex (Alex.Aasman@test.com)",
+    "priority": "Medium1",
+    "serverity": "High",
+    "occurs": "Weekly",
+    "createTicketBeforeDropdown": "On Completion of Ticket",
+    "createNextTicketOn": "Completiondate",
+    "activityDurationDays": "2",
+    "defaultView": "Default View",
+    "manageTicketStatus": "Assigned"
+  },
+  "manageTicket": {
+    "priority": "Medium1",
+    "reportedBy": "username@test.com",
+    "assignedTo": "Aasman, Alex (Alex.Aasman@test.com)",
+    "severity": "High",
+    "notifyReportedBy": "Yes",
+    "equipmentType": "Automation_Chhaya",
+    "overDueStatus": "",
+    "expectedTat": "",
+    "slaBreachedLevel": "",
+    "activityDurationDays": "2",
+    "totalDurationInDays": "",
+    "defectIssueEvidence": "",
+    "totalTat": "",
+    "comments": "",
+    "isClosed": "",
+    "activityCompletionDateTime": "",
+    "remarks": "Ticket created by Recurring Ticket",
+    "ticketCloseAttachments": "",
+    "equipmentLocation": "Automation location test",
+    "ticketNLR": "NLR-AU-L-test",
+    "status": "Open",
+    "ticketType": "Ticket Type Automation",
+    "ticketGroup": "automation group",
+    "manageTicketEquipmentType": [
+      "Automation_Category"
+    ]
+  },
+
+  "department" : {
+      "inDirectProject" : "Ca-wsp-231-02216-00",
+      "inDirectTask" : "PascaleTask012"
+  }
+
+
+}

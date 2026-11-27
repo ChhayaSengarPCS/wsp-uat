@@ -1,0 +1,31 @@
+
+# Dependencies
+node_modules/
+
+# Playwright reports and test results
+playwright-report/
+test-results/
+
+# Allure reports
+allure-report/
+allure-results/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
