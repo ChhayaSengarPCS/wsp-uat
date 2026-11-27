@@ -42,12 +42,14 @@ jobs:
 
       - name: Generate Playwright HTML report
         if: always()
+        shell: pwsh
         run: |
-          if [ -d playwright-report ]; then
-            echo "Playwright report generated"
-          else
-            echo "No Playwright report found"
-          fi
+          if (Test-Path "playwright-report") {
+            Write-Host "Playwright report generated"
+          }
+          else {
+            Write-Host "No Playwright report found"
+          }
 
       - name: Upload execution reports
         if: always()
